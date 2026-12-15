@@ -1,0 +1,8 @@
+# Scraped texts are copyrighted: keep them out of git.
+data/raw/
+data/interim/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
