@@ -23,3 +23,5 @@ Put the scraped CSV files in `data/raw/` (not tracked by git):
 ## Steps
 
 1. `python scripts/01_build_corpus.py` merges the sources, removes duplicates and flags prose. Output: `data/interim/corpus_v0.csv`.
+2. `python scripts/02_scrape_setopati_authors.py` downloads Setopati pages (cached, 1.5 s apart) to recover author names.
+3. `python scripts/03_poet_names.py` merges poet name spellings across scripts. Fix wrong merges in `data/poet_overrides.csv`. Output: `data/interim/corpus_v1.csv`, `poets.csv`.
