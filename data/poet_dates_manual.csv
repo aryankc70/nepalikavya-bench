@@ -1,0 +1,30 @@
+poet_name,born,died,checked,note
+भानुभक्त आचार्य,1814.0,1868.0,yes,Verified on ne.wikipedia.org/wiki/भानुभक्त_आचार्य
+लेखनाथ पौड्याल,1885.0,1966.0,yes,Verified on ne.wikipedia.org/wiki/लेखनाथ_पौड्याल; page gives 1941 BS birth and 1966 death
+धरणीधर कोइराला,1893.0,1980.0,yes,Verified on ne.wikipedia.org/wiki/धरणीधर_कोइराला; 1949 BS birth (Magh) corresponds to 1893
+युद्धप्रसाद मिश्र,1907.0,1991.0,yes,Verified on ne.wikipedia.org/wiki/युद्धप्रसाद_मिश्र; 1964 BS birth and 2047 BS death
+बालकृष्ण सम,1903.0,1981.0,yes,Verified on ne.wikipedia.org/wiki/बालकृष्ण_सम; 1959 BS birth and 2038 BS death
+सिद्धिचरण श्रेष्ठ,1912.0,1992.0,yes,Verified on ne.wikipedia.org/wiki/सिद्धिचरण_श्रेष्ठ; 1969 BS birth and 2049 BS death
+केदारमान व्यथित,1914.0,1998.0,yes,Verified on ne.wikipedia.org/wiki/केदारमान_व्यथित
+गोपालप्रसाद रिमाल,1918.0,1973.0,yes,Verified on ne.wikipedia.org/wiki/गोपालप्रसाद_रिमाल; 1975 BS birth and 2030 BS death
+माधवप्रसाद घिमिरे,1919.0,2020.0,yes,Verified on ne.wikipedia.org/wiki/माधवप्रसाद_घिमिरे
+मोहन कोइराला,1926.0,2007.0,yes,Verified on ne.wikipedia.org/wiki/मोहन_कोइराला; page gives 1983–2063 BS
+भूपी शेरचन,1937.0,1989.0,yes,Verified on ne.wikipedia.org/wiki/भूपी_शेरचन; corrects supplied birth year to 1937
+हरिभक्त कटुवाल,1935.0,1980.0,yes,Verified on ne.wikipedia.org/wiki/हरिभक्त_कटुवाल
+पारिजात,1937.0,1993.0,yes,Verified on ne.wikipedia.org/wiki/पारिजात_(साहित्यकार); 1994–2050 BS
+ईश्वरवल्लभ,1937.0,2008.0,yes,Verified on ne.wikipedia.org/wiki/ईश्वरवल्लभ
+बैरागी काइँला,1939.0,,yes,Verified on ne.wikipedia.org/wiki/बैरागी_काइँला; 1996 BS birth; no death date listed
+गोपाल योञ्जन,1943.0,1997.0,yes,"Verified on ne.wikipedia.org/wiki/गोपाल_योञ्जन; born 1943, died aged 53"
+अभि सुवेदी,1945.0,,yes,Verified on ne.wikipedia.org/wiki/अभि_सुवेदी; born 30 June 1945; living
+बानिरा गिरी,1946.0,2021.0,yes,"Verified on ne.wikipedia.org/wiki/वानीरा_गिरि; born 11 April 1946, died 23 May 2021"
+Shrawan Mukarung,1964.0,,yes,Verified on ne.wikipedia.org/wiki/श्रवण_मुकारुङ; 2021 BS Jestha 26 corresponds to 1964; living
+दुर्गालाल श्रेष्ठ,1935.0,,yes,Verified on ne.wikipedia.org/wiki/दुर्गालाल_श्रेष्ठ; born July 1935; living
+भीमदर्शन रोका,1930.0,2003.0,yes,Verified on ne.wikipedia.org/wiki/भीमदर्शन_रोका; 1987–2059 BS
+क्षेत्रप्रताप अधिकारी,1943.0,2014.0,yes,Verified on ne.wikipedia.org/wiki/क्षेत्रप्रताप_अधिकारी; 1999–2070 BS
+कालीप्रसाद रिजाल,,,no,Could not verify a matching biographical page on ne.wikipedia.org; left dates blank
+मनप्रसाद सुब्बा,,,no,Could not verify a matching biographical page on ne.wikipedia.org; left dates blank
+Abhas,,,yes,REJECT: Wikidata matched the wrong person (Kishore Kumar)
+भवानी भिक्षु,1914,1981,no,"Wikidata says born 1966, which cannot be right for someone who died in 1981; 1914 is Claude's guess (1971 BS); check"
+मनु ब्राजाकी,1942,,no,"Wikidata gives death year 1942, the same as birth: an error; check"
+इन्दिरा प्रसाई,,,yes,REJECT: Wikidata birth year 2014 is impossible for a published poet
+जीवन आचार्य,,,no,REJECT: Wikidata birth year 1999 looks like a different person; check
