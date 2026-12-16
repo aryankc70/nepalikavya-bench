@@ -1,0 +1,59 @@
+{
+  "poems": 10133,
+  "poems_with_poet": 8722,
+  "poets": 2172,
+  "lines": 387354,
+  "stanzas": 215291,
+  "words": 1649434,
+  "characters": 8583539,
+  "vocabulary": 195924,
+  "hapax_legomena": 118798,
+  "type_token_ratio": 0.1188,
+  "mean_words_per_line": 4.46,
+  "poems_mostly_rhymed": 814,
+  "poems_with_era": 1170,
+  "lengths": {
+    "lines per poem": {
+      "mean": 38.2,
+      "median": 32.0,
+      "min": 2,
+      "max": 662,
+      "p5": 10.0,
+      "p95": 84.0
+    },
+    "words per poem": {
+      "mean": 162.8,
+      "median": 132.0,
+      "min": 8,
+      "max": 3288,
+      "p5": 48.0,
+      "p95": 362.0
+    },
+    "characters per poem": {
+      "mean": 847.1,
+      "median": 693.0,
+      "min": 59,
+      "max": 17223,
+      "p5": 238.0,
+      "p95": 1878.3999999999996
+    }
+  },
+  "setopati_years_bs": [
+    "२०७८",
+    "२०७९",
+    "२०८०",
+    "२०८१",
+    "२०८२"
+  ],
+  "pipeline": {
+    "Rows scraped (4 sites)": 12434,
+    "Book/index pages removed": 55,
+    "Empty texts removed": 33,
+    "Duplicate copies merged": 609,
+    "Prose items removed": 1370,
+    "Multi-poem bundle posts removed": 15,
+    "Hindi texts removed": 85,
+    "Translations removed": 134,
+    "Poems in the dataset": 10133
+  }
+}
