@@ -27,6 +27,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from nkb import chhanda as ch  # noqa: E402
 
+# v3 on purpose: step 14 removes the lines where poets name their metre,
+# which are the test labels here. The scanner skips those lines itself.
 CORPUS = ROOT / "data" / "interim" / "corpus_v3.csv"
 OUT = ROOT / "results"
 ERAS = ["early", "middle", "recent"]

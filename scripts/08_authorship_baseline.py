@@ -42,7 +42,9 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.svm import LinearSVC
 
 ROOT = Path(__file__).resolve().parents[1]
-CORPUS = ROOT / "data" / "interim" / "corpus_v3.csv"
+CORPUS = ROOT / "data" / "interim" / "corpus_v4.csv"     # signature lines removed (step 14)
+if not CORPUS.exists():
+    CORPUS = ROOT / "data" / "interim" / "corpus_v3.csv"
 OUT = ROOT / "results"
 
 MIN_POEMS = 20

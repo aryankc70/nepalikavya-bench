@@ -4,6 +4,6 @@
 
 | Method | Accuracy | Macro-F1 |
 |---|---|---|
-| features_only | 0.337 ± 0.012 | 0.309 ± 0.016 |
-| char_ngrams | 0.735 ± 0.014 | 0.715 ± 0.017 |
-| char_ngrams_plus_features | 0.714 ± 0.018 | 0.695 ± 0.019 |
+| features_only | 0.326 ± 0.014 | 0.298 ± 0.018 |
+| char_ngrams | 0.716 ± 0.008 | 0.692 ± 0.012 |
+| char_ngrams_plus_features | 0.689 ± 0.010 | 0.667 ± 0.012 |
